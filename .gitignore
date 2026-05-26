@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime outputs and local memory
+outputs/
+memory/
+*.log
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Sensitive real-world Excel files should live outside the repo or be explicitly allowlisted.
+real_data/
+private/
+customer_files/
+erp_templates_private/
